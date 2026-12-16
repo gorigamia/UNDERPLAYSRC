@@ -1,6 +1,6 @@
 /* ==========================================================================
    Christmas: the site's dark system lit in gold and pine, with a string of
-   lights, glass baubles, snow with depth and a gold sleigh crossing the sky.
+   lights, glass baubles, and snow with depth.
    ========================================================================== */
 :global(html.xmas-on body) {
   --theme-accent: #e8c35a;
@@ -83,33 +83,6 @@
   0% { transform: translate3d(0, -8vh, 0); }
   50% { transform: translate3d(var(--drift, 0px), 54vh, 0); }
   100% { transform: translate3d(0, 112vh, 0); }
-}
-
-/* ---------- the gold sleigh ---------- */
-.santa {
-  position: fixed;
-  top: 12%;
-  left: 0;
-  z-index: 1;
-  pointer-events: none;
-  animation: santaFly 34s linear infinite;
-  filter: drop-shadow(0 0 18px rgba(232, 195, 90, 0.35));
-}
-
-@keyframes santaFly {
-  0%, 60% { transform: translate3d(-420px, 30px, 0); opacity: 0; }
-  62% { opacity: 0.9; }
-  90% { opacity: 0.9; }
-  100% { transform: translate3d(calc(100vw + 420px), -60px, 0); opacity: 0; }
-}
-
-.santaInner {
-  animation: santaBob 1.8s ease-in-out infinite;
-}
-
-@keyframes santaBob {
-  0%, 100% { transform: translateY(0) rotate(-3deg); }
-  50% { transform: translateY(-7px) rotate(-1deg); }
 }
 
 /* ---------- string of lights along the top ---------- */
@@ -288,16 +261,6 @@
     display: none;
   }
 
-  .santa {
-    top: 18%;
-    transform-origin: left center;
-  }
-
-  .santa svg {
-    width: 240px;
-    height: 64px;
-  }
-
   .swag:nth-child(n + 11) {
     display: none;
   }
@@ -305,14 +268,9 @@
 
 @media (prefers-reduced-motion: reduce) {
   .flake,
-  .santa,
   .bauble,
   .ornament,
   .mist {
     animation: none;
-  }
-
-  .santa {
-    display: none;
   }
 }

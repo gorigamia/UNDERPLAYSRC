@@ -1,7 +1,6 @@
 import { useEffect } from 'react';
 import './christmas.css';
 import { isChristmasSeason } from './season';
-import SantaSleigh from './SantaSleigh';
 import styles from './ChristmasOverlay.module.css';
 
 // Snow in three depths: far (tiny, sharp, slow), mid, and near (big, out of focus, like light on a lens).
@@ -66,8 +65,6 @@ export default function ChristmasOverlay() {
           />
         ))}
       </div>
-
-      <SantaSleigh />
 
       <div className={styles.lights} aria-hidden="true">
         {SWAGS.map((swag) => (
